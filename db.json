@@ -1,0 +1,2789 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "name": "sai",
+      "email": "sai@gmail.com",
+      "password": "sai123",
+      "id": "CBH2AfMVQ4I"
+    },
+    {
+      "name": "mani",
+      "email": "aaa@gmail.com",
+      "password": "aaa123",
+      "id": "EsBm7EWqnWA"
+    }
+  ],
+  "bookings": [],
+  "buses": [
+    {
+      "id": "1",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1001",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Bangalore",
+      "departure": "06:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1299,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "KPHB",
+        "Ameerpet",
+        "LB Nagar"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Silk Board",
+        "Electronic City",
+        "Whitefield"
+      ]
+    },
+    {
+      "id": "2",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1002",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Chennai",
+      "departure": "05:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "Lakdikapul",
+        "Koti",
+        "Uppal"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Koyambedu",
+        "Guindy",
+        "Tambaram"
+      ]
+    },
+    {
+      "id": "3",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1003",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Goa",
+      "departure": "04:00 PM",
+      "arrival": "10:00 AM",
+      "duration": "18 Hours",
+      "busType": "AC Sleeper",
+      "price": 1799,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "BHEL",
+        "Kukatpally",
+        "Patancheru"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao",
+        "Calangute"
+      ]
+    },
+    {
+      "id": "4",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1004",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Vijayawada",
+      "departure": "07:00 AM",
+      "arrival": "01:00 PM",
+      "duration": "6 Hours",
+      "busType": "AC Seater",
+      "price": 599,
+      "availableSeats": 25,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "LB Nagar",
+        "Dilsukhnagar"
+      ],
+      "dropPoints": [
+        "Pandit Nehru Bus Station",
+        "Auto Nagar",
+        "Benz Circle"
+      ]
+    },
+    {
+      "id": "5",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1005",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Visakhapatnam",
+      "departure": "06:30 PM",
+      "arrival": "06:30 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1399,
+      "availableSeats": 22,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "Dilsukhnagar",
+        "Uppal"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Maddilapalem"
+      ]
+    },
+    {
+      "id": "6",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1006",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Mumbai",
+      "departure": "05:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "Lakdikapul",
+        "Shamshabad"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Andheri",
+        "Bandra",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "7",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1007",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Pune",
+      "departure": "06:00 PM",
+      "arrival": "08:00 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 19,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "KPHB",
+        "BHEL"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "8",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1008",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "Kukatpally",
+        "Ameerpet"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "9",
+      "busName": "TSRTC Express",
+      "busNumber": "TS1009",
+      "operator": "TSRTC",
+      "from": "Hyderabad",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "MGBS",
+        "LB Nagar",
+        "Uppal"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "10",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1101",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Hyderabad",
+      "departure": "06:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1299,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board",
+        "Yeshwanthpur"
+      ],
+      "dropPoints": [
+        "MGBS",
+        "KPHB",
+        "Ameerpet",
+        "LB Nagar"
+      ]
+    },
+    {
+      "id": "11",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1109",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "KR Puram",
+        "Whitefield"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "12",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1102",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Chennai",
+      "departure": "05:30 PM",
+      "arrival": "12:30 AM",
+      "duration": "7 Hours",
+      "busType": "AC Seater",
+      "price": 799,
+      "availableSeats": 22,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "Electronic City",
+        "Marathahalli"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Koyambedu",
+        "Guindy",
+        "Tambaram"
+      ]
+    },
+    {
+      "id": "13",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1103",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Goa",
+      "departure": "04:00 PM",
+      "arrival": "10:00 AM",
+      "duration": "18 Hours",
+      "busType": "AC Sleeper",
+      "price": 1799,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "Yeshwanthpur",
+        "Tumkur Road"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao",
+        "Calangute"
+      ]
+    },
+    {
+      "id": "14",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1104",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Vijayawada",
+      "departure": "07:00 AM",
+      "arrival": "02:00 PM",
+      "duration": "7 Hours",
+      "busType": "AC Seater",
+      "price": 699,
+      "availableSeats": 25,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "Electronic City",
+        "Whitefield"
+      ],
+      "dropPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "15",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1105",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Visakhapatnam",
+      "departure": "06:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "13 Hours",
+      "busType": "AC Sleeper",
+      "price": 1399,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "KR Puram",
+        "Marathahalli"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Maddilapalem"
+      ]
+    },
+    {
+      "id": "16",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1106",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Mumbai",
+      "departure": "05:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "Electronic City",
+        "Nelamangala"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Andheri",
+        "Bandra",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "17",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1107",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Pune",
+      "departure": "06:00 PM",
+      "arrival": "08:00 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 19,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "Yeshwanthpur",
+        "Tumkur Road"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "18",
+      "busName": "KSRTC Express",
+      "busNumber": "KA1108",
+      "operator": "KSRTC",
+      "from": "Bangalore",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Majestic",
+        "Electronic City",
+        "Hebbal"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "19",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1209",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Tambaram",
+        "Guindy"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "20",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1201",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Hyderabad",
+      "departure": "06:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1299,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Koyambedu",
+        "Guindy",
+        "Tambaram"
+      ],
+      "dropPoints": [
+        "MGBS",
+        "KPHB",
+        "Ameerpet",
+        "LB Nagar"
+      ]
+    },
+    {
+      "id": "21",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1202",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Bangalore",
+      "departure": "05:30 PM",
+      "arrival": "12:30 AM",
+      "duration": "7 Hours",
+      "busType": "AC Seater",
+      "price": 799,
+      "availableSeats": 22,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Koyambedu",
+        "Perungudi"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board",
+        "Whitefield"
+      ]
+    },
+    {
+      "id": "22",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1203",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Goa",
+      "departure": "04:00 PM",
+      "arrival": "10:00 AM",
+      "duration": "18 Hours",
+      "busType": "AC Sleeper",
+      "price": 1799,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Tambaram",
+        "Guindy"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao",
+        "Calangute"
+      ]
+    },
+    {
+      "id": "23",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1204",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Vijayawada",
+      "departure": "07:00 AM",
+      "arrival": "01:00 PM",
+      "duration": "6 Hours",
+      "busType": "AC Seater",
+      "price": 599,
+      "availableSeats": 25,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Guindy",
+        "Tambaram"
+      ],
+      "dropPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "24",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1205",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Visakhapatnam",
+      "departure": "06:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "13 Hours",
+      "busType": "AC Sleeper",
+      "price": 1399,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Perungudi",
+        "Tambaram"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Maddilapalem"
+      ]
+    },
+    {
+      "id": "25",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1206",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Mumbai",
+      "departure": "05:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Guindy",
+        "Tambaram"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Andheri",
+        "Bandra",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "26",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1207",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Pune",
+      "departure": "06:00 PM",
+      "arrival": "08:00 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 19,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Tambaram",
+        "Guindy"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "27",
+      "busName": "TNSTC Express",
+      "busNumber": "TN1208",
+      "operator": "TNSTC",
+      "from": "Chennai",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "CMBT",
+        "Guindy",
+        "Perungudi"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "28",
+      "busName": "KTCL Express",
+      "busNumber": "GA2801",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Hyderabad",
+      "departure": "06:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1399,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ],
+      "dropPoints": [
+        "MGBS",
+        "KPHB",
+        "Ameerpet",
+        "LB Nagar"
+      ]
+    },
+    {
+      "id": "29",
+      "busName": "KTCL Express",
+      "busNumber": "GA2802",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Bangalore",
+      "departure": "05:30 PM",
+      "arrival": "12:30 AM",
+      "duration": "7 Hours",
+      "busType": "AC Seater",
+      "price": 799,
+      "availableSeats": 22,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Mapusa",
+        "Calangute"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board",
+        "Whitefield"
+      ]
+    },
+    {
+      "id": "30",
+      "busName": "KTCL Express",
+      "busNumber": "GA2803",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Chennai",
+      "departure": "04:00 PM",
+      "arrival": "10:00 AM",
+      "duration": "18 Hours",
+      "busType": "AC Sleeper",
+      "price": 1799,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Margao",
+        "Mapusa"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Guindy",
+        "Tambaram"
+      ]
+    },
+    {
+      "id": "31",
+      "busName": "KTCL Express",
+      "busNumber": "GA2804",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Vijayawada",
+      "departure": "07:00 AM",
+      "arrival": "01:00 PM",
+      "duration": "6 Hours",
+      "busType": "AC Seater",
+      "price": 699,
+      "availableSeats": 25,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Mapusa"
+      ],
+      "dropPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "32",
+      "busName": "KTCL Express",
+      "busNumber": "GA2805",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Visakhapatnam",
+      "departure": "06:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "13 Hours",
+      "busType": "AC Sleeper",
+      "price": 1399,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Margao"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Maddilapalem"
+      ]
+    },
+    {
+      "id": "33",
+      "busName": "KTCL Express",
+      "busNumber": "GA2806",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Mumbai",
+      "departure": "05:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Andheri",
+        "Bandra",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "34",
+      "busName": "KTCL Express",
+      "busNumber": "GA2807",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Pune",
+      "departure": "06:00 PM",
+      "arrival": "08:00 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 19,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Calangute",
+        "Margao"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "35",
+      "busName": "KTCL Express",
+      "busNumber": "GA2808",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Mapusa"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "36",
+      "busName": "KTCL Express",
+      "busNumber": "GA2809",
+      "operator": "KTCL",
+      "from": "Goa",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Panaji",
+        "Margao"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "37",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3701",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Hyderabad",
+      "departure": "06:00 PM",
+      "arrival": "10:00 PM",
+      "duration": "4 Hours",
+      "busType": "AC Seater",
+      "price": 499,
+      "availableSeats": 28,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Auto Nagar"
+      ],
+      "dropPoints": [
+        "MGBS",
+        "KPHB",
+        "Ameerpet",
+        "LB Nagar"
+      ]
+    },
+    {
+      "id": "38",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3702",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Bangalore",
+      "departure": "05:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Gannavaram"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board",
+        "Whitefield"
+      ]
+    },
+    {
+      "id": "39",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3703",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Chennai",
+      "departure": "04:00 PM",
+      "arrival": "10:00 PM",
+      "duration": "6 Hours",
+      "busType": "AC Seater",
+      "price": 699,
+      "availableSeats": 24,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Gannavaram"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Guindy",
+        "Tambaram"
+      ]
+    },
+    {
+      "id": "40",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3704",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Goa",
+      "departure": "03:00 PM",
+      "arrival": "07:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1699,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Benz Circle"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ]
+    },
+    {
+      "id": "41",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3705",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Visakhapatnam",
+      "departure": "07:00 AM",
+      "arrival": "12:00 PM",
+      "duration": "5 Hours",
+      "busType": "AC Seater",
+      "price": 599,
+      "availableSeats": 30,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Auto Nagar"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Maddilapalem"
+      ]
+    },
+    {
+      "id": "42",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3706",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Mumbai",
+      "departure": "06:00 PM",
+      "arrival": "10:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Benz Circle"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Andheri",
+        "Bandra",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "43",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3707",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Pune",
+      "departure": "05:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 19,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Auto Nagar"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "44",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3708",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Benz Circle"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "45",
+      "busName": "APSRTC Express",
+      "busNumber": "AP3709",
+      "operator": "APSRTC",
+      "from": "Vijayawada",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "PNBS",
+        "Gannavaram"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "46",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4601",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Hyderabad",
+      "departure": "06:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1399,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Maddilapalem",
+        "Gajuwaka"
+      ],
+      "dropPoints": [
+        "MGBS",
+        "KPHB",
+        "Ameerpet",
+        "LB Nagar"
+      ]
+    },
+    {
+      "id": "47",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4602",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Bangalore",
+      "departure": "05:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Maddilapalem",
+        "Dwaraka Nagar"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board",
+        "Whitefield"
+      ]
+    },
+    {
+      "id": "48",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4603",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Chennai",
+      "departure": "04:00 PM",
+      "arrival": "10:00 PM",
+      "duration": "6 Hours",
+      "busType": "AC Seater",
+      "price": 699,
+      "availableSeats": 25,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Maddilapalem"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Guindy",
+        "Tambaram"
+      ]
+    },
+    {
+      "id": "49",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4604",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Goa",
+      "departure": "03:00 PM",
+      "arrival": "07:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1699,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Gajuwaka"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ]
+    },
+    {
+      "id": "50",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4605",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Vijayawada",
+      "departure": "07:00 AM",
+      "arrival": "12:00 PM",
+      "duration": "5 Hours",
+      "busType": "AC Seater",
+      "price": 599,
+      "availableSeats": 30,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Maddilapalem"
+      ],
+      "dropPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "51",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4606",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Mumbai",
+      "departure": "06:00 PM",
+      "arrival": "10:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Dwaraka Nagar"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Andheri",
+        "Bandra",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "52",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4607",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Pune",
+      "departure": "05:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Gajuwaka"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "53",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4608",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Maddilapalem"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "54",
+      "busName": "APSRTC Express",
+      "busNumber": "AP4609",
+      "operator": "APSRTC",
+      "from": "Visakhapatnam",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "RTC Complex",
+        "Gajuwaka"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "55",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5501",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Hyderabad",
+      "departure": "06:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Borivali",
+        "Thane"
+      ],
+      "dropPoints": [
+        "MGBS",
+        "KPHB",
+        "Ameerpet",
+        "LB Nagar"
+      ]
+    },
+    {
+      "id": "56",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5502",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Bangalore",
+      "departure": "05:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Andheri",
+        "Thane"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board",
+        "Whitefield"
+      ]
+    },
+    {
+      "id": "57",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5503",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Chennai",
+      "departure": "04:00 PM",
+      "arrival": "10:00 AM",
+      "duration": "18 Hours",
+      "busType": "AC Sleeper",
+      "price": 1799,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Borivali"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Guindy",
+        "Tambaram"
+      ]
+    },
+    {
+      "id": "58",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5504",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Goa",
+      "departure": "07:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1299,
+      "availableSeats": 22,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Panvel",
+        "Thane"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ]
+    },
+    {
+      "id": "59",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5505",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Vijayawada",
+      "departure": "06:30 PM",
+      "arrival": "08:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane"
+      ],
+      "dropPoints": [
+        "PNBS",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "60",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5506",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Visakhapatnam",
+      "departure": "05:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1699,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Borivali"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Maddilapalem"
+      ]
+    },
+    {
+      "id": "61",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5507",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Pune",
+      "departure": "06:00 PM",
+      "arrival": "09:00 PM",
+      "duration": "3 Hours",
+      "busType": "AC Seater",
+      "price": 399,
+      "availableSeats": 30,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane",
+        "Panvel"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "62",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5508",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Borivali",
+        "Thane"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "63",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5509",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "64",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5510",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Hyderabad",
+      "departure": "05:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1899,
+      "availableSeats": 14,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane",
+        "Borivali"
+      ],
+      "dropPoints": [
+        "MGBS Hyderabad",
+        "Ameerpet",
+        "Kukatpally"
+      ]
+    },
+    {
+      "id": "65",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5511",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Bangalore",
+      "departure": "04:45 PM",
+      "arrival": "08:45 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane",
+        "Panvel"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board"
+      ]
+    },
+    {
+      "id": "66",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5512",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Chennai",
+      "departure": "04:30 PM",
+      "arrival": "10:30 AM",
+      "duration": "18 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Borivali",
+        "Thane"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Tambaram",
+        "Guindy"
+      ]
+    },
+    {
+      "id": "67",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5513",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Goa",
+      "departure": "06:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "12 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ]
+    },
+    {
+      "id": "68",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5514",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Vijayawada",
+      "departure": "05:15 PM",
+      "arrival": "09:15 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1799,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Panvel"
+      ],
+      "dropPoints": [
+        "PNBS Vijayawada",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "69",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5515",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Visakhapatnam",
+      "departure": "03:45 PM",
+      "arrival": "11:45 AM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 2299,
+      "availableSeats": 11,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane",
+        "Borivali"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Dwaraka Nagar"
+      ]
+    },
+    {
+      "id": "70",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5516",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Pune",
+      "departure": "07:00 PM",
+      "arrival": "11:00 PM",
+      "duration": "4 Hours",
+      "busType": "AC Sleeper",
+      "price": 499,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane",
+        "Panvel"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "71",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5517",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Delhi",
+      "departure": "04:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 13,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Borivali",
+        "Thane"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "72",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5518",
+      "operator": "MSRTC",
+      "from": "Mumbai",
+      "to": "Kolkata",
+      "departure": "03:30 PM",
+      "arrival": "01:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Dadar",
+        "Thane"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "73",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5519",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Hyderabad",
+      "departure": "06:00 PM",
+      "arrival": "07:00 AM",
+      "duration": "13 Hours",
+      "busType": "AC Sleeper",
+      "price": 1499,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ],
+      "dropPoints": [
+        "MGBS Hyderabad",
+        "Ameerpet",
+        "Kukatpally"
+      ]
+    },
+    {
+      "id": "74",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5520",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Bangalore",
+      "departure": "05:30 PM",
+      "arrival": "07:30 AM",
+      "duration": "14 Hours",
+      "busType": "AC Sleeper",
+      "price": 1699,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Katraj",
+        "Hinjewadi"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board"
+      ]
+    },
+    {
+      "id": "75",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5521",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Chennai",
+      "departure": "04:30 PM",
+      "arrival": "09:30 AM",
+      "duration": "17 Hours",
+      "busType": "AC Sleeper",
+      "price": 1899,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Katraj"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Tambaram",
+        "Guindy"
+      ]
+    },
+    {
+      "id": "76",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5522",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Goa",
+      "departure": "08:00 PM",
+      "arrival": "06:00 AM",
+      "duration": "10 Hours",
+      "busType": "AC Sleeper",
+      "price": 999,
+      "availableSeats": 20,
+      "totalSeats": 40,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Katraj"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ]
+    },
+    {
+      "id": "77",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5523",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Vijayawada",
+      "departure": "05:00 PM",
+      "arrival": "08:00 AM",
+      "duration": "15 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 17,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Hinjewadi"
+      ],
+      "dropPoints": [
+        "PNBS Vijayawada",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "78",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5524",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Visakhapatnam",
+      "departure": "03:30 PM",
+      "arrival": "11:30 AM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Shivaji Nagar"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Dwaraka Nagar"
+      ]
+    },
+    {
+      "id": "79",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5525",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Mumbai",
+      "departure": "07:00 PM",
+      "arrival": "11:00 PM",
+      "duration": "4 Hours",
+      "busType": "AC Sleeper",
+      "price": 499,
+      "availableSeats": 24,
+      "totalSeats": 40,
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Thane",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "80",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5526",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Delhi",
+      "departure": "04:00 PM",
+      "arrival": "01:00 PM",
+      "duration": "21 Hours",
+      "busType": "AC Sleeper",
+      "price": 2099,
+      "availableSeats": 11,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Katraj",
+        "Shivaji Nagar"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    },
+    {
+      "id": "81",
+      "busName": "MSRTC Express",
+      "busNumber": "MH5527",
+      "operator": "MSRTC",
+      "from": "Pune",
+      "to": "Kolkata",
+      "departure": "03:00 PM",
+      "arrival": "02:00 PM",
+      "duration": "23 Hours",
+      "busType": "AC Sleeper",
+      "price": 2299,
+      "availableSeats": 9,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Swargate",
+        "Shivaji Nagar"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "82",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5528",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Hyderabad",
+      "departure": "04:00 PM",
+      "arrival": "02:00 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2299,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ],
+      "dropPoints": [
+        "MGBS Hyderabad",
+        "Ameerpet",
+        "Kukatpally"
+      ]
+    },
+    {
+      "id": "83",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5529",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Bangalore",
+      "departure": "03:30 PM",
+      "arrival": "02:30 PM",
+      "duration": "23 Hours",
+      "busType": "AC Sleeper",
+      "price": 2499,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board"
+      ]
+    },
+    {
+      "id": "84",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5530",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Chennai",
+      "departure": "03:00 PM",
+      "arrival": "03:00 PM",
+      "duration": "24 Hours",
+      "busType": "AC Sleeper",
+      "price": 2599,
+      "availableSeats": 11,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Tambaram",
+        "Guindy"
+      ]
+    },
+    {
+      "id": "85",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5531",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Goa",
+      "departure": "05:00 PM",
+      "arrival": "05:00 PM",
+      "duration": "24 Hours",
+      "busType": "AC Sleeper",
+      "price": 2399,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ]
+    },
+    {
+      "id": "86",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5532",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Vijayawada",
+      "departure": "04:30 PM",
+      "arrival": "04:30 PM",
+      "duration": "24 Hours",
+      "busType": "AC Sleeper",
+      "price": 2399,
+      "availableSeats": 13,
+      "totalSeats": 40,
+      "rating": 4.4,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Sarai Kale Khan"
+      ],
+      "dropPoints": [
+        "PNBS Vijayawada",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "87",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5533",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Visakhapatnam",
+      "departure": "03:30 PM",
+      "arrival": "06:30 PM",
+      "duration": "27 Hours",
+      "busType": "AC Sleeper",
+      "price": 2699,
+      "availableSeats": 8,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Dwaraka Nagar"
+      ]
+    },
+    {
+      "id": "88",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5534",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Mumbai",
+      "departure": "05:00 PM",
+      "arrival": "01:00 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 14,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Thane",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "89",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5535",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Pune",
+      "departure": "04:30 PM",
+      "arrival": "02:30 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2199,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "90",
+      "busName": "RSRTC Express",
+      "busNumber": "DL5536",
+      "operator": "RSRTC",
+      "from": "Delhi",
+      "to": "Kolkata",
+      "departure": "06:00 PM",
+      "arrival": "02:00 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 2099,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ],
+      "dropPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ]
+    },
+    {
+      "id": "91",
+      "busName": "WBTC Express",
+      "busNumber": "WB5537",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Hyderabad",
+      "departure": "04:30 PM",
+      "arrival": "10:30 AM",
+      "duration": "18 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 14,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ],
+      "dropPoints": [
+        "MGBS Hyderabad",
+        "Ameerpet",
+        "Kukatpally"
+      ]
+    },
+    {
+      "id": "92",
+      "busName": "WBTC Express",
+      "busNumber": "WB5538",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Bangalore",
+      "departure": "03:30 PM",
+      "arrival": "02:30 PM",
+      "duration": "23 Hours",
+      "busType": "AC Sleeper",
+      "price": 2399,
+      "availableSeats": 11,
+      "totalSeats": 40,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?w=800",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ],
+      "dropPoints": [
+        "Majestic",
+        "Electronic City",
+        "Silk Board"
+      ]
+    },
+    {
+      "id": "93",
+      "busName": "WBTC Express",
+      "busNumber": "WB5539",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Chennai",
+      "departure": "05:00 PM",
+      "arrival": "09:00 AM",
+      "duration": "16 Hours",
+      "busType": "AC Sleeper",
+      "price": 1899,
+      "availableSeats": 16,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Howrah Station"
+      ],
+      "dropPoints": [
+        "CMBT",
+        "Tambaram",
+        "Guindy"
+      ]
+    },
+    {
+      "id": "94",
+      "busName": "WBTC Express",
+      "busNumber": "WB5540",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Goa",
+      "departure": "03:00 PM",
+      "arrival": "04:00 PM",
+      "duration": "25 Hours",
+      "busType": "AC Sleeper",
+      "price": 2499,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Salt Lake"
+      ],
+      "dropPoints": [
+        "Panaji",
+        "Mapusa",
+        "Margao"
+      ]
+    },
+    {
+      "id": "95",
+      "busName": "WBTC Express",
+      "busNumber": "WB5541",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Vijayawada",
+      "departure": "05:30 PM",
+      "arrival": "12:30 PM",
+      "duration": "19 Hours",
+      "busType": "AC Sleeper",
+      "price": 1999,
+      "availableSeats": 13,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Howrah Station",
+        "Salt Lake"
+      ],
+      "dropPoints": [
+        "PNBS Vijayawada",
+        "Benz Circle",
+        "Auto Nagar"
+      ]
+    },
+    {
+      "id": "96",
+      "busName": "WBTC Express",
+      "busNumber": "WB5542",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Visakhapatnam",
+      "departure": "07:00 PM",
+      "arrival": "08:00 AM",
+      "duration": "13 Hours",
+      "busType": "AC Sleeper",
+      "price": 1599,
+      "availableSeats": 18,
+      "totalSeats": 40,
+      "rating": 4.7,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ],
+      "dropPoints": [
+        "RTC Complex",
+        "Gajuwaka",
+        "Dwaraka Nagar"
+      ]
+    },
+    {
+      "id": "97",
+      "busName": "WBTC Express",
+      "busNumber": "WB5543",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Mumbai",
+      "departure": "04:00 PM",
+      "arrival": "02:00 PM",
+      "duration": "22 Hours",
+      "busType": "AC Sleeper",
+      "price": 2299,
+      "availableSeats": 12,
+      "totalSeats": 40,
+      "rating": 4.6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZmD0c6Sfvq3Ll4Mhe24y7URrJIL49FqgLHL7ngCf9A&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Howrah Station"
+      ],
+      "dropPoints": [
+        "Dadar",
+        "Thane",
+        "Borivali"
+      ]
+    },
+    {
+      "id": "98",
+      "busName": "WBTC Express",
+      "busNumber": "WB5544",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Pune",
+      "departure": "03:30 PM",
+      "arrival": "03:30 PM",
+      "duration": "24 Hours",
+      "busType": "AC Sleeper",
+      "price": 2399,
+      "availableSeats": 10,
+      "totalSeats": 40,
+      "rating": 4.5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oPtTPAGxm3E8tHk-RNGmZlSU7Fhb2DU5UhNWcnNt5Q&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Salt Lake"
+      ],
+      "dropPoints": [
+        "Swargate",
+        "Shivaji Nagar",
+        "Hinjewadi"
+      ]
+    },
+    {
+      "id": "99",
+      "busName": "WBTC Express",
+      "busNumber": "WB5545",
+      "operator": "WBTC",
+      "from": "Kolkata",
+      "to": "Delhi",
+      "departure": "06:00 PM",
+      "arrival": "02:00 PM",
+      "duration": "20 Hours",
+      "busType": "AC Sleeper",
+      "price": 2099,
+      "availableSeats": 15,
+      "totalSeats": 40,
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSP9gObm_WhYHHJK2hAJHyyZBGSaF3RlGGUCtiRHZGg&s=10",
+      "isBooked": false,
+      "boardingPoints": [
+        "Esplanade",
+        "Howrah Station",
+        "Salt Lake"
+      ],
+      "dropPoints": [
+        "ISBT Kashmere Gate",
+        "Anand Vihar",
+        "Sarai Kale Khan"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
